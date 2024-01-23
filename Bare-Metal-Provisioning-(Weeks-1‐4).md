@@ -10,6 +10,11 @@
 * After installing the appropriate version of ESXi, I created a user called "root" with a password of my choosing.
 * Going to 192.168.7.21 while on the correct network through google brings me to the VMware ESXi host panel. 
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/4527cdbc-d21a-4bd7-b01d-70e2ac369630)
+
+***
+
+### Setting up VMs
+
 * Now that the ESXi is fully installed and I can login, I can start creating VMs, configuring network settings, and setting up datastores.
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/b4205a00-b4ad-4104-b479-a31440db5b07)
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/4ae5418e-2ca5-4698-8b48-76bb477cd65e)
