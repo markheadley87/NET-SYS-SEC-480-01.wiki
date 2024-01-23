@@ -21,5 +21,26 @@
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/76d76bb1-6da3-4a38-80f4-8e856cd1d1c5)
 * The upstream gateway is: 192.168.7.250
 * Now lets check if the fw can ping the wider internet
+
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/b253332c-7002-4b8f-a60a-752a78425449)
+
+* Now that that is setup, lets create the ubuntu VM
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/f47cd15b-43f5-4cfb-a1c2-6fad2b1d2dc7)
+
+* The ubuntu VM is create, and a user named "Mark" is what I use to sign in. 
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/6cf14947-61b5-4f2a-8ebb-3e4f8b01beb5)
+
+* Once logged in, I setup my network settings through the network GUI.
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/81404cb1-4302-4afc-9639-3563eedd4d76)
+
+* As well as making my user a sudo user with the command: ```sudo usermod -aG sudo mark``` I also made sure the ubuntu VM can browse to the ```champlain.edu``` website.
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/1a978b01-1cd0-48d5-a45b-a55605f166f2)
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/ac56b0b8-96a0-44b2-93c6-cf215efe28ae)
+
+
+
 
