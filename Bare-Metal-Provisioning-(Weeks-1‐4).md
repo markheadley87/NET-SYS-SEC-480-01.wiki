@@ -42,9 +42,12 @@
 
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/81404cb1-4302-4afc-9639-3563eedd4d76)
 
-* As well as making my user a sudo user with the command: ```sudo usermod -aG sudo mark``` I also made sure the ubuntu VM can browse to the ```champlain.edu``` website.
+* As well as making my user a sudo user with the command: ```sudo usermod -aG sudo mark```.
 
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/1a978b01-1cd0-48d5-a45b-a55605f166f2)
+
+* I also made sure the ubuntu VM can browse to the ```champlain.edu``` website.
+
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/ac56b0b8-96a0-44b2-93c6-cf215efe28ae)
 
 
