@@ -23,6 +23,7 @@
 * I make sure to connect the appropriate network adapters needed to connect the firewall to the internet
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/8fbaa55f-e93a-4d8c-8c5b-b19993d285ce)
 * After that, I boot up the firewall to configure the WAN and LAN settings as well as the upstream gateway for the VM to connect to the wider internet
+
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/76d76bb1-6da3-4a38-80f4-8e856cd1d1c5)
 * The upstream gateway is: 192.168.7.250
 * Now lets check if the fw can ping the wider internet
