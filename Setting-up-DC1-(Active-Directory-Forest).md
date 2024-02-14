@@ -38,6 +38,21 @@ _In this image it is under the name "SERVER_EVAL..."_
 
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/a6166a41-b295-4cb7-9c5c-e92fd9b36887)
 
+* This is the screen that it should bring you to, make sure to not click out of the window in the center
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/b27f5020-2a35-4704-abd4-7b645b091563)
+
+* Now that we are in the sysprep menu, there are some things we need to setup.
+* Open up powershell and type ```sconfig``` into it
+* Once inside sconfig, we will do these preperations:
+
+ > Select 5: Change to manual windows updates
+
+ > Select 9: Change timezone to Eastern
+
+ > Select 6: Install updates - ALL
+
+
 
 
 
