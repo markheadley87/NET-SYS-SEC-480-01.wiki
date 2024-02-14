@@ -61,7 +61,14 @@ _In this image it is under the name "SERVER_EVAL..."_
 
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/23c70c7e-952b-48ec-a0a5-189d3b2ed07a)
 
+* Make sure to press "No" when asked to restart, and recheck for udpates
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/ac9b1c67-926d-4ada-aeb2-9e74f9821fad)
+
 * Repeat 6 (above) until there are no more updates to install which should look like this:
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/b5a53d5c-cfb1-46c9-9b23-2f2133e61e39)
+
 
 
 
