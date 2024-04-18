@@ -34,6 +34,6 @@
 
 - (Obviously I pressed cancel, but you would press finish if you were going through the process for the first time)
 
-
+[(Video Walkthrough)](https://drive.google.com/file/d/1Cxpz6Jd1N37z6CVZz5U4uo8QEg_vMKnV/view?usp=drive_link)
 ===================================================================================================================
 
