@@ -26,5 +26,6 @@
 - [Rocky Inv](https://github.com/markheadley87/NET-SYS-SEC-480-01/blob/main/rocky-inv.yml)
 - A successful ansible playbook run should look like this:
 
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/ce93de05-62f0-4a4f-b34b-17ac0af05d08)
 
 
