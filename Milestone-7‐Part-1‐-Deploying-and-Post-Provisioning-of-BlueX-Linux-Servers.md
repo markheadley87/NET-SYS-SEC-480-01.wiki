@@ -2,3 +2,12 @@
 
 - First of all, we downloaded a rocky ISO from the official rocky site, we're specifically looking for the "Rocky-9.1-x86_64-minimal.iso" 
 - Once we created a simple VM using the iso in our ESXI host, we ran [this](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/rhel-sealer.sh) script inside the rocky VM to sysprep it for snapshot creation.
+- Once sysprepped, turn the VM off and create the snapshot
+
+# Static Routing, Ansible DHCP Setup
+
+- The first thing we do here, is we have to create a static route to allow traffic from the main network into the blue network. We do this by creating a static route inside of our 480fw (in my case, a pfsense router). This screenshot is how it should work: 
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/8a47e1f4-a5a1-4f67-a767-6f8f606e7abe)
+
+- F
