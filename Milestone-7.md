@@ -24,4 +24,7 @@
 - This section was was a little hard, but once I created the necessary requirements for the ansible playbook to work (pre-created deployer user, deployer inside a setup sudo group), it went really smoothly. The ansible playbook and inventory code for this lab can be found here:
 - [Playbook Code](https://github.com/markheadley87/NET-SYS-SEC-480-01/blob/main/rocky-ans.yml)
 - [Rocky Inv](https://github.com/markheadley87/NET-SYS-SEC-480-01/blob/main/rocky-inv.yml)
+- A successful ansible playbook run should look like this:
+
+
 
