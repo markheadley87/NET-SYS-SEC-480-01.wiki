@@ -18,6 +18,7 @@
 
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/a28c019e-db43-414e-8c18-f3579d08c7bf)
 
+- Video link for bot 7-1 and 7-2 [here](https://drive.google.com/file/d/1ohMIaci2XAWbaMci0Fkuadi64jyDnU6u/view?usp=drive_link)
 
 # 7-3 Post Provisioning Rocky-1-3 with Ansible
 
@@ -27,6 +28,8 @@
 - A successful ansible playbook run should look like this:
 
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/ce93de05-62f0-4a4f-b34b-17ac0af05d08)
+
+Link to 7-3 video [here](https://drive.google.com/file/d/17oQymppvjTXwzBCwRt4LZZUW7CoTXhZF/view?usp=drive_link)
 
 # 7-4 Post Provisioning Ubuntu 1-2 with Ansible
 
@@ -39,5 +42,7 @@
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/ee7f84d7-92d3-42fc-92a4-006a7e670cea)
 
 - It errored out because once it applied the netplan, the IP's changed to being the static 30 and 31, therefore it wasn't able to access the boxes.
+
+- Link to 7-4 video [here](https://drive.google.com/file/d/1t14bPg1ul0AoYHFLrAI2EaWoPQ4fCWAT/view?usp=drive_link)
 
 
