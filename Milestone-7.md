@@ -4,7 +4,7 @@
 - Once we created a simple VM using the iso in our ESXI host, we ran [this](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/rhel-sealer.sh) script inside the rocky VM to sysprep it for snapshot creation.
 - Once sysprepped, turn the VM off and create the snapshot
 
-# Static Routing, Ansible DHCP Setup
+# 7.2 DHCP Services on fw-blue1 and a static (or dynamic) route on 480-fw
 
 - The first thing we do here, is we have to create a static route to allow traffic from the main network into the blue network. We do this by creating a static route inside of our 480fw (in my case, a pfsense router). This screenshot is how it should work: 
 
@@ -17,4 +17,10 @@
 - Making the rocky clones, using my 480 utils, should look like this:
 
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/a28c019e-db43-414e-8c18-f3579d08c7bf)
+
+
+# 7-3 Post Provisioning Rocky-1-3 with Ansible
+
+- This section was was a little hard, but once I created the necessary requirements for the ansible playbook to work (pre-created deployer user, deployer inside a setup sudo group), it went really smoothly. The ansible playbook and inventory code for this lab can be found here:
+- 
 
