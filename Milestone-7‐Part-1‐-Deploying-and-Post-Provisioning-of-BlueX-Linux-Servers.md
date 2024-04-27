@@ -10,4 +10,11 @@
 
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/8a47e1f4-a5a1-4f67-a767-6f8f606e7abe)
 
-- Then, with the code found in these 3 files [blue-fw1-vars](https://github.com/markheadley87/NET-SYS-SEC-480-01/blob/main/blue-fw1-vars.yml) [vyos-blue](https://github.com/markheadley87/NET-SYS-SEC-480-01/blob/main/vyos-blue.yml) [hosts](https://github.com/markheadley87/NET-SYS-SEC-480-01/blob/main/hosts.yml)
+- Then, with the code found in these 3 files [blue-fw1-vars](https://github.com/markheadley87/NET-SYS-SEC-480-01/blob/main/blue-fw1-vars.yml) [vyos-blue](https://github.com/markheadley87/NET-SYS-SEC-480-01/blob/main/vyos-blue.yml) [hosts](https://github.com/markheadley87/NET-SYS-SEC-480-01/blob/main/hosts.yml) I use ansible to configure dhcp on blue-fw1. A successful result looks like this: 
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/ee6dfb38-ce0f-489d-ba98-2cdec2c22cc5)
+
+- Making the rocky clones, using my 480 utils, should look like this:
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/a28c019e-db43-414e-8c18-f3579d08c7bf)
+
