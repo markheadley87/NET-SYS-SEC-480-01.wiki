@@ -32,6 +32,6 @@
 
 - This section was equally as hard, but it did help to learn from the mistakes of last milestone (7-3). 
 - I really started to understand what most of the smaller errors meant, especially when they pointed me in a specific direction. 
-- My code is here: [Playbook]( Post Provisioning Ubuntu 1-2 with Ansible) [ubuntu-inv]( Post Provisioning Ubuntu 1-2 with Ansible) [netplan]( Post Provisioning Ubuntu 1-2 with Ansible)
+- My code is here: [Playbook](https://github.com/markheadley87/NET-SYS-SEC-480-01/blob/main/ubuntu-playbook.yml) [ubuntu-inv](https://github.com/markheadley87/NET-SYS-SEC-480-01/blob/main/ubuntu-inv.yml) [netplan](https://github.com/markheadley87/NET-SYS-SEC-480-01/blob/main/netplan.yml.j2)
 
 
