@@ -18,7 +18,7 @@
 
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/a28c019e-db43-414e-8c18-f3579d08c7bf)
 
-- Video link for bot 7-1 and 7-2 [here](https://drive.google.com/file/d/1ohMIaci2XAWbaMci0Fkuadi64jyDnU6u/view?usp=drive_link)
+- Video link for both 7-1 and 7-2 [here](https://drive.google.com/file/d/1ohMIaci2XAWbaMci0Fkuadi64jyDnU6u/view?usp=drive_link)
 
 # 7-3 Post Provisioning Rocky-1-3 with Ansible
 
