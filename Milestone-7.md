@@ -34,4 +34,10 @@
 - I really started to understand what most of the smaller errors meant, especially when they pointed me in a specific direction. 
 - My code is here: [Playbook](https://github.com/markheadley87/NET-SYS-SEC-480-01/blob/main/ubuntu-playbook.yml) [ubuntu-inv](https://github.com/markheadley87/NET-SYS-SEC-480-01/blob/main/ubuntu-inv.yml) [netplan](https://github.com/markheadley87/NET-SYS-SEC-480-01/blob/main/netplan.yml.j2)
 
+- Here's what it looked like when it worked:
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/ee7f84d7-92d3-42fc-92a4-006a7e670cea)
+
+- It errored out because once it applied the netplan, the IP's changed to being the static 30 and 31, therefore it wasn't able to access the boxes.
+
 
