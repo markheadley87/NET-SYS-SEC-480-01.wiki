@@ -28,4 +28,10 @@
 
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/ce93de05-62f0-4a4f-b34b-17ac0af05d08)
 
+# 7-4 Post Provisioning Ubuntu 1-2 with Ansible
+
+- This section was equally as hard, but it did help to learn from the mistakes of last milestone (7-3). 
+- I really started to understand what most of the smaller errors meant, especially when they pointed me in a specific direction. 
+- My code is here: [Playbook]( Post Provisioning Ubuntu 1-2 with Ansible) [ubuntu-inv]( Post Provisioning Ubuntu 1-2 with Ansible) [netplan]( Post Provisioning Ubuntu 1-2 with Ansible)
+
 
