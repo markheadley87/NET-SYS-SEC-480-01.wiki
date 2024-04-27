@@ -10,4 +10,4 @@
 
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/8a47e1f4-a5a1-4f67-a767-6f8f606e7abe)
 
-- F
+- Then, with the code found in these 3 files [blue-fw1-vars](https://github.com/markheadley87/NET-SYS-SEC-480-01/blob/main/blue-fw1-vars.yml) [vyos-blue](https://github.com/markheadley87/NET-SYS-SEC-480-01/blob/main/vyos-blue.yml) [hosts](https://github.com/markheadley87/NET-SYS-SEC-480-01/blob/main/hosts.yml)
