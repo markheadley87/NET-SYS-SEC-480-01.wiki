@@ -9,6 +9,8 @@
 ```
 - After using these functions in my 480 utils, I was then able to proceed onto 9.2
 
+[Milestone 9-1 Video](https://drive.google.com/file/d/1diXES50aTlK6ITD7vXfJ_L5va0JezIr_/view?usp=drive_link)
+
 # 9.2 ADDS Deployment
 
 - The main part of this lab was making an ansible playbook to automate the setup of an ADDS setup on a windows server. 
@@ -17,6 +19,8 @@
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/5e4896f9-0108-4942-9791-2aa2a2bb31a6)
 
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/ef610a2f-0351-414b-8dd9-ebe60790f04e)
+
+[Milestone 9-2 Video](https://drive.google.com/file/d/1v4CN54iNfKmUkkTmBGPVyv5dM3qPrdEv/view?usp=drive_link)
 
 
 
