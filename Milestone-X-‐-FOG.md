@@ -52,3 +52,31 @@ Here is a screenshot of a couple of things regarding to how the fog server shoul
 
 - Those two changes fixed all my issues, no hiccups, everything went butter smooth. 
 
+## Actually getting the target capture image onto the FOG server
+
+- I went into the FOG server > Image Management > Create New Image
+- Followed these settings:
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/8f8d7662-80b8-43e3-acf5-9577530c62e1)
+
+- Then we go into the VM, network boot from BIOS, the FOG server should pick it up and show this screen:
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/5bc4c5da-7409-4438-b2cc-a837b48cd74e)
+
+- Use the arrow keys to move to the "Quick Registration and Inventory" button, and press enter. 
+- Let it boot all the way through, until it shows the screen right after booting from bios like before, then power off the VM for the moment. 
+- Once the VM is powered off, we're going to make a new task. 
+- Go into the FOG server's web management panel again, navigate to Hosts > List All Hosts
+- Then press the yellow upload button:
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/b94e712b-4e12-4c32-9a02-0d0c5ad0b80b)
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/60df5c73-fd58-41d0-ad18-e66a8bb0e6ac)
+
+
+- Then we navigate to Tasks > List All Hosts and press the yellow upload button there too. 
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/27ce369a-203b-49ff-9d6b-1ff604d63179)
+
+- Once that 
+
