@@ -27,17 +27,28 @@ Here is a screenshot of a couple of things regarding to how the fog server shoul
 
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/5c3f9280-cfc5-4177-92ed-24fb36a266e2)
 
-## Target Capture
+## Target Capture Issues
 
 - This was one of the most infuriating parts of the lab, not because it was difficult, but because the video we had to follow was severely outdated and caused lots of problems. 
 - The video starts off by using oneliners to make a capture target, which is made easier because we have a 480utils array of scripts at our disposal so that was fine. 
 - The issues arise when we go to boot the capture target clone of xubuntu into BIOS. There are two issues here:
-1. ESXI has seemingly update since the video, and we now use ESXI Compatibility 8.0 on all of our VMs which prevented me from booting into legacy bios as shown in the video. I tried getting it to network boot from the EFI bios, but kept pushing me away to the hard disk. 
+1. ESXI has seemingly update since the video, and we now use ESXI Compatibility 8.0 on all of our VMs which prevented me from booting into legacy bios as shown in the video. I tried getting it to network boot from the EFI bios, but kept pushing me away to the hard disk. Creating a new VM by hand, and setting it to ESXI 6.5 Compatibility like the walkthrough allows you to boot to legacy bios, when taking the packet capture, because of issue #2 below, the xubuntu 22.04 just wouldnt even install while in 6.5 Compatibility mode.
 1a. This is what it shows when you try to boot into legacy bios on an ESXI 8.0 Compatibility
  
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/b29923eb-e244-4ec0-a958-fd5b5de171a0)
 
-
 2. Xubuntu has also updated, we now use version 22.04 and not 20.04.
 
-- These issues caused me serious problems. 
+- These issues caused me serious problems when trying to hand make a VM that I could actually capture from. Like I said above, you needed to be in ESXI 6.5 mode to boot to legacy bios, but when I did this, it would cause xubuntu 22.04 to hang randomly while installing it to the hard disk (needed to install it before I could take an image capture because its not a snapshot clone) and just entirely not install.
+
+## Target Capture Solutions..
+
+- I literally just grabbed the 20.04 xubuntu build from [here](https://cdimage.ubuntu.com/xubuntu/releases/focal/release/xubuntu-20.04.6-desktop-amd64.iso) and used that iso to make a new VM. Making the new VM was the same as all the way back in Milestone 1 when we created the xubuntu VM, just with two essential changes...
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/e2769abe-93e7-48f8-95d2-642238743ffb)
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/1978f10e-e620-42b1-b145-3bc9038285f0)
+
+
+- Those two changes fixed all my issues, no hiccups, everything went butter smooth. 
+
