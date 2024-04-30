@@ -76,7 +76,7 @@ Here is a screenshot of a couple of things regarding to how the fog server shoul
 
 - Then we navigate to Tasks > List All Hosts and press the yellow upload button there too. 
 
-![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/27ce369a-203b-49ff-9d6b-1ff604d63179
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/27ce369a-203b-49ff-9d6b-1ff604d63179)
 
 - Once that is done, we network boot the VM again this time, and it should show a page like this:
 
