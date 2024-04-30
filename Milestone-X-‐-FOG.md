@@ -90,6 +90,19 @@ Here is a screenshot of a couple of things regarding to how the fog server shoul
 - The 16.00 GiB (Size of the disk that the VM uses) is important, this shows that the image was fully captured.
 - Now you can make a new VM, network boot to the FOG server, and select Deploy Image, and you should have a fully imaged xubuntu VM!
 
+## Deliverables Condensed:
+### - Deliverable 1
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/dcd920a6-5674-4173-baf3-a1996b77b4d4)
+
+### - Deliverable 2:
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/47963996-3794-4898-8009-9d019d5de03a)
+
+### - Deliverable 3:
+
+
+
 
 
 
