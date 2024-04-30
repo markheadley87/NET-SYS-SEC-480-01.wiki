@@ -76,7 +76,20 @@ Here is a screenshot of a couple of things regarding to how the fog server shoul
 
 - Then we navigate to Tasks > List All Hosts and press the yellow upload button there too. 
 
-![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/27ce369a-203b-49ff-9d6b-1ff604d63179)
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/27ce369a-203b-49ff-9d6b-1ff604d63179
 
-- Once that 
+- Once that is done, we network boot the VM again this time, and it should show a page like this:
+
+![Screenshot 2024-04-29 080146](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/386fee08-8c3b-40a1-9d19-624578bb0d04)
+
+- Once that finishes, power down the VM again, go back to the FOG web panel. Navigate to Images > List All Images
+- It should look like this:
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/c32461a0-7c33-4911-9d0c-0cf83d137526)
+
+- The 16.00 GiB (Size of the disk that the VM uses) is important, this shows that the image was fully captured.
+- Now you can make a new VM, network boot to the FOG server, and select Deploy Image, and you should have a fully imaged xubuntu VM!
+
+
+
 
