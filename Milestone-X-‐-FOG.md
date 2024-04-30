@@ -14,5 +14,17 @@
 
 ![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/ecba209d-071a-4d5f-8662-b6dd87d49133)
 
+-  After creating the clone, I followed these steps to set up the FOG server
+1. Create a fog sudo user
+2. Name the host (fog)
+3. Static IP of 10.0.17.56
+4. Add A and PTR records for your fog server on the DC1
+5. Configure the second disk
+6. Adjust SELinux - permissive or off, and allow FOG needed services through firewall
+7. Install FOG (this may take some time, fog installer is slow, be patient!)
 
--  
+Here is a screenshot of a couple of things regarding to how the fog server should look like after all of that
+
+![image](https://github.com/markheadley87/NET-SYS-SEC-480-01/assets/71234063/5c3f9280-cfc5-4177-92ed-24fb36a266e2)
+
+- 
