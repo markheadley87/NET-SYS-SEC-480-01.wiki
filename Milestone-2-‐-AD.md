@@ -84,3 +84,5 @@ Import-Module ADDSDeployment
 ```
 Install-ADDSForest -DomainName "domain.local"
 ```
+
+[Video](https://drive.google.com/file/d/1ZMH4iV08pShveQeTAP3TYkgBhFE1exSO/view?usp=drive_link)
