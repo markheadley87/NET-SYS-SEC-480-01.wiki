@@ -4,7 +4,7 @@
 
 ### List what SIEM you will use, what server OS and which agent on the BLUE network you will use
 
-- I’m going to use Wazuh, as I have experience with it before, launching it on an Ubuntu server, and the agent I’ll be using is the FOG server. This is so I could hypothetically monitor the images I create and keep them more secure.
+> - I’m going to use Wazuh, as I have experience with it before, launching it on an Ubuntu server, and the agent I’ll be using is the FOG server. This is so I could hypothetically monitor the images I create and keep them more secure.
 
 ### List/link the install guide(s) that you will use
 
@@ -27,7 +27,7 @@ https://packages.wazuh.com/4.3/wazuh-install.sh
 - Run the script:
 
 ```
-bash ./wazuh-install.sh
+bash wazuh-install.sh --wazuh-dashboard dashboard
 ```
 
 - Extract wazuh passwords:
@@ -35,4 +35,39 @@ bash ./wazuh-install.sh
 ```
 tar -O -xvf wazuh-install-files.tar wazuh-install-files/wazuh-passwords.txt
 ```
+
+### Install Wazuh on Rocky Agent (FOG)
+
+- Adding Wazuh Repo
+
+```
+rpm --import https://packages.wazuh.com/key/GPG-KEY-WAZUH
+```
+```
+cat > /etc/yum.repos.d/wazuh.repo << EOF
+[wazuh]
+gpgcheck=1
+gpgkey=https://packages.wazuh.com/key/GPG-KEY-WAZUH
+enabled=1
+name=EL-\$releasever - Wazuh
+baseurl=https://packages.wazuh.com/4.x/yum/
+protect=1
+EOF
+```
+
+- Deploy the Wazuh Agent
+
+```
+WAZUH_MANAGER="10.0.0.2" yum install wazuh-agent
+```
+
+- Enable Wazuh as a system service
+
+```
+systemctl daemon-reload
+systemctl enable wazuh-agent
+systemctl start wazuh-agent
+```
+
+- 
 
